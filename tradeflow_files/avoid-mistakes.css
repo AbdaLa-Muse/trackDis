@@ -1,0 +1,12 @@
+/* TradeFlow v11.13.32 — isolated Avoid These Mistakes page */
+.avoid-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.avoid-panel{padding:22px;min-width:0}.avoid-heading{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:800;margin:0 0 14px}.avoid-heading .symbol{color:var(--accent)}
+.avoid-description{font-size:13px;color:var(--muted);margin:0 0 16px;line-height:1.5}
+.avoid-editor{width:100%;min-height:155px;resize:vertical;padding:13px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);color:var(--text);font:inherit;line-height:1.5;box-sizing:border-box}
+.avoid-editor:focus,.avoid-select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.avoid-controls{display:flex;gap:10px;margin-top:12px;align-items:center;flex-wrap:wrap}.avoid-select{width:auto;max-width:100%;min-width:150px;flex:0 1 185px;border:1px solid var(--line);border-radius:10px;color:var(--text);background:var(--panel2);padding:10px;font:inherit;font-size:13px}
+.avoid-button{border:0;background:var(--accent);color:white;font:inherit;font-weight:800;border-radius:10px;padding:10px 16px;white-space:nowrap}.avoid-button:disabled{opacity:.55;cursor:not-allowed}
+.avoid-error{color:var(--red);font-size:13px;margin-top:12px}.avoid-success{color:var(--green);font-size:13px;margin-top:12px}
+.avoid-group{border:1px solid var(--line);background:var(--panel2);border-radius:14px;padding:15px;margin-bottom:12px}.avoid-group-title{font-size:15px;font-weight:800;display:flex;align-items:center;gap:9px;margin:0 0 12px}.avoid-count{margin-left:auto;color:var(--muted);font-size:12px}
+.avoid-note{display:flex;gap:8px;align-items:flex-start;border-top:1px solid var(--line);padding:11px 0}.avoid-note:first-of-type{border-top:none}.avoid-note-text{flex:1;min-width:0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.55}.avoid-note-dot{color:var(--accent);padding-top:2px}.avoid-note-actions{display:flex;gap:4px}.avoid-icon-button{background:transparent;color:var(--muted);border:1px solid var(--line);padding:6px 8px;border-radius:8px;font:inherit;font-size:12px;cursor:pointer}.avoid-icon-button:hover{color:var(--text);border-color:var(--accent)}.avoid-empty{color:var(--muted);font-size:13px;padding:8px 0}
+@media(max-width:750px){.avoid-grid{grid-template-columns:1fr}.avoid-panel{padding:16px}.avoid-editor{min-height:125px}.avoid-controls{flex-wrap:wrap}.avoid-select{flex:0 1 165px}}
